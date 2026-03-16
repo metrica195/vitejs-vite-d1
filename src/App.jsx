@@ -562,8 +562,8 @@ function PantallaLead({ empresa, sector, onEnviar }) {
     try {
       // ── IMPORTANTE: Reemplaza el ID de Formspree con el tuyo ──
       // Ve a formspree.io, crea una cuenta gratis y obtén tu endpoint
-      // Se ve así: https://formspree.io/f/XXXXXXXX
-      await fetch('https://formspree.io/f/XXXXXXXX', {
+      // Se ve así: https://formspree.io/f/mdawlqvv
+      await fetch('https://formspree.io/f/mdawlqvv', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
